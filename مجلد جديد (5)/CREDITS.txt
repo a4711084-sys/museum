@@ -1,0 +1,7 @@
+مصادر المشروع 
+- images/*.png (جرة, مفتاح, تطريز, عود, زيتون, كوفية): صور وفّرها الطالب. المصدر/الأداة: [توليد الذكاء الصناعي] .
+- labels/*.png: لوحات مولّدة برمجياً  بخط DejaVu Sans (رخصة DejaVu Fonts الحرة).
+- sounds/ambient.wav و sounds/click.wav: أصوات مولّدة برمجياً .
+- js/aframe.min.js: مكتبة A-Frame 1.6.0، رخصة MIT، https://aframe.io
+- index.html و js/museum.js:.
+- js/images-data.js: نسخة Base64 من صور images و labels لتعمل عند فتح الملف مباشرة (بنفس مصادرها).
